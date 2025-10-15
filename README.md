@@ -6,7 +6,6 @@
 
 **WPBench** is the Geekbench of WordPress — a reproducible, hardware-sensitive benchmark designed to help you compare CPU performance across different hosting environments.
 
-![WPBench Dashboard](screenshot-1.png)
 
 ## Why WPBench?
 
