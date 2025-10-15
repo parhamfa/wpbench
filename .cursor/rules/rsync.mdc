@@ -1,0 +1,5 @@
+---
+description: after any change is made to the project waiting for me to test
+alwaysApply: false
+---
+rsync project to my local installation located at: '/Users/parhamfatemi/Local Sites/rx1/app/public/wp-content/plugins/wpbench'

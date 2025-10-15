@@ -1,0 +1,31 @@
+{
+  "name": "parhamfa/wpbench",
+  "description": "Hardware-focused WordPress benchmarking plugin",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Parham Fatemi",
+      "email": "parham@example.com",
+      "homepage": "https://github.com/parhamfa"
+    }
+  ],
+  "homepage": "https://github.com/parhamfa/wpbench",
+  "support": {
+    "issues": "https://github.com/parhamfa/wpbench/issues",
+    "source": "https://github.com/parhamfa/wpbench"
+  },
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "WPBench\\": "includes/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}
+
