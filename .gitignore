@@ -1,5 +1,3 @@
-# WordPress Plugin .gitignore
-
 # Dependencies
 node_modules/
 vendor/
@@ -7,6 +5,30 @@ vendor/
 # Build outputs
 admin/assets/build/
 dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
 # Logs
 *.log
@@ -26,18 +48,6 @@ coverage/
 # nyc test coverage
 .nyc_output
 
-# Grunt intermediate storage
-.grunt
-
-# Bower dependency directory
-bower_components
-
-# node-waf configuration
-.lock-wscript
-
-# Compiled binary addons
-build/Release
-
 # Dependency directories
 jspm_packages/
 
@@ -53,25 +63,6 @@ jspm_packages/
 # Yarn Integrity file
 .yarn-integrity
 
-# dotenv environment variables file
-.env
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
 # WordPress specific
 wp-config.php
 wp-content/uploads/
@@ -80,20 +71,10 @@ wp-content/backup-db/
 wp-content/advanced-cache.php
 wp-content/wp-cache-config.php
 
-# Plugin specific
-*.zip
-*.tar.gz
-
 # Temporary files
-tmp/
-temp/
+*.tmp
+*.temp
 
-# Composer
-composer.lock
-
-# Package lock files (keep package-lock.json for consistency)
-# yarn.lock
-
-# Build artifacts
-*.min.js
-*.min.css
+# Backup files
+*.bak
+*.backup

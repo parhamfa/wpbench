@@ -274,7 +274,7 @@ Inspired by:
 
 ## Support
 
-- **Documentation**: [GitHub Wiki](https://github.com/parhamfa/wpbench/wiki)
+- **Documentation**: [wpbench.com/docs](https://wpbench.com/docs)
 - **Issues**: [GitHub Issues](https://github.com/parhamfa/wpbench/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/parhamfa/wpbench/discussions)
 
